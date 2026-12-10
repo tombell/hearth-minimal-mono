@@ -1,0 +1,230 @@
+{
+ "format": 1,
+ "name": "Minimal Mono",
+ "apps": [
+  {
+   "id": "dev.tombell.tvguide",
+   "name": "TV Guide"
+  },
+  {
+   "id": "com.webos.app.livetv",
+   "name": "Live TV"
+  },
+  {
+   "id": "com.webos.app.hdmi2",
+   "name": "PlayStation 5"
+  },
+  {
+   "id": "bbc.iplayer.3.0",
+   "name": "BBC iPlayer"
+  },
+  {
+   "id": "com.itvx.app",
+   "name": "ITVX - fresh, free strea"
+  },
+  {
+   "id": "com.channel4.ondemand",
+   "name": "Channel 4"
+  },
+  {
+   "id": "com.c5.accedo.app",
+   "name": "5"
+  },
+  {
+   "id": "tv.twitch.tv.starshot.lg",
+   "name": "Twitch"
+  },
+  {
+   "id": "youtube.leanback.v4",
+   "name": "YouTube"
+  },
+  {
+   "id": "netflix",
+   "name": "Netflix"
+  },
+  {
+   "id": "amazon",
+   "name": "Prime Video"
+  },
+  {
+   "id": "com.webos.app.mediadiscovery",
+   "name": "Media Player"
+  },
+  {
+   "id": "ooo.lew.lifesgoodwithoutspying",
+   "name": "Life's Good Without Spyi"
+  },
+  {
+   "id": "org.webosbrew.hbchannel",
+   "name": "Homebrew"
+  },
+  {
+   "id": "org.webosbrew.safeupdate",
+   "name": "HB Updater"
+  },
+  {
+   "id": "com.webos.app.browser",
+   "name": "Browser"
+  },
+  {
+   "id": "com.webos.app.discovery",
+   "name": "LG Content Store"
+  },
+  {
+   "id": "com.webos.app.lgchannels",
+   "name": "LG Channels"
+  },
+  {
+   "id": "com.webos.app.sportsteamsettings",
+   "name": "Sports"
+  },
+  {
+   "id": "com.webos.app.homeconnect",
+   "name": "Home Dashboard"
+  },
+  {
+   "id": "com.webos.app.lifeonscreen",
+   "name": "LG Gallery+"
+  },
+  {
+   "id": "com.webos.app.camera",
+   "name": "Camera"
+  },
+  {
+   "id": "com.webos.app.storagemanager",
+   "name": "Memory Care"
+  },
+  {
+   "id": "com.webos.app.lglink-full",
+   "name": "LG Link"
+  },
+  {
+   "id": "org.webosbrew.homechooser",
+   "name": "Home Chooser"
+  },
+  {
+   "id": "io.github.pustal.webspace",
+   "name": "WebSpace"
+  }
+ ],
+ "icons": [
+  {
+   "app": "dev.tombell.tvguide",
+   "file": "icons/dev.tombell.tvguide.png"
+  },
+  {
+   "app": "com.webos.app.livetv",
+   "file": "icons/com.webos.app.livetv.png"
+  },
+  {
+   "app": "com.webos.app.hdmi1",
+   "file": "icons/com.webos.app.hdmi1.png"
+  },
+  {
+   "app": "com.webos.app.hdmi2",
+   "file": "icons/com.webos.app.hdmi2.png"
+  },
+  {
+   "app": "com.webos.app.hdmi3",
+   "file": "icons/com.webos.app.hdmi3.png"
+  },
+  {
+   "app": "bbc.iplayer.3.0",
+   "file": "icons/bbc.iplayer.3.0.png"
+  },
+  {
+   "app": "com.itvx.app",
+   "file": "icons/com.itvx.app.png"
+  },
+  {
+   "app": "com.channel4.ondemand",
+   "file": "icons/com.channel4.ondemand.png"
+  },
+  {
+   "app": "com.c5.accedo.app",
+   "file": "icons/com.c5.accedo.app.png"
+  },
+  {
+   "app": "tv.twitch.tv.starshot.lg",
+   "file": "icons/tv.twitch.tv.starshot.lg.png"
+  },
+  {
+   "app": "youtube.leanback.v4",
+   "file": "icons/youtube.leanback.v4.png"
+  },
+  {
+   "app": "netflix",
+   "file": "icons/netflix.png"
+  },
+  {
+   "app": "amazon",
+   "file": "icons/amazon.png"
+  },
+  {
+   "app": "com.webos.app.mediadiscovery",
+   "file": "icons/com.webos.app.mediadiscovery.png"
+  },
+  {
+   "app": "ooo.lew.lifesgoodwithoutspying",
+   "file": "icons/ooo.lew.lifesgoodwithoutspying.png"
+  },
+  {
+   "app": "org.webosbrew.hbchannel",
+   "file": "icons/org.webosbrew.hbchannel.png"
+  },
+  {
+   "app": "org.webosbrew.safeupdate",
+   "file": "icons/org.webosbrew.safeupdate.png"
+  },
+  {
+   "app": "com.webos.app.browser",
+   "file": "icons/com.webos.app.browser.png"
+  },
+  {
+   "app": "com.webos.app.discovery",
+   "file": "icons/com.webos.app.discovery.png"
+  },
+  {
+   "app": "com.webos.app.lgchannels",
+   "file": "icons/com.webos.app.lgchannels.png"
+  },
+  {
+   "app": "com.webos.app.sportsteamsettings",
+   "file": "icons/com.webos.app.sportsteamsettings.png"
+  },
+  {
+   "app": "com.webos.app.homeconnect",
+   "file": "icons/com.webos.app.homeconnect.png"
+  },
+  {
+   "app": "com.webos.app.lifeonscreen",
+   "file": "icons/com.webos.app.lifeonscreen.png"
+  },
+  {
+   "app": "com.webos.app.camera",
+   "file": "icons/com.webos.app.camera.png"
+  },
+  {
+   "app": "com.webos.app.storagemanager",
+   "file": "icons/com.webos.app.storagemanager.png"
+  },
+  {
+   "app": "com.webos.app.lglink-full",
+   "file": "icons/com.webos.app.lglink-full.png"
+  },
+  {
+   "app": "org.webosbrew.homechooser",
+   "file": "icons/org.webosbrew.homechooser.png"
+  },
+  {
+   "app": "io.github.pustal.webspace",
+   "file": "icons/io.github.pustal.webspace.png"
+  }
+ ],
+ "wallpaper": {
+  "file": "wallpaper/photo.png"
+ },
+ "saver": {
+  "file": "saver/Lakeside_Bench.mp4"
+ }
+}
