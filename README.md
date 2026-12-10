@@ -2,6 +2,8 @@
 
 Minimal monochrome icons for the [Hearth](https://github.com/rudra-avatar/Hearth) launcher on rooted LG webOS TVs.
 
+![Minimal Mono theme on Hearth](docs/preview.png)
+
 `icons/` contains 160x160 white-on-transparent PNGs for monochrome tile styles. The original exported icons are kept in `icons-original/`.
 
 ## Package
