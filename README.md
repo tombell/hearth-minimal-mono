@@ -1,27 +1,21 @@
-# Hearth — Minimal Mono
+# hearth-minimal-mono
 
-A minimal monochrome icon theme for [Hearth](https://github.com/rudra-avatar/Hearth) on LG webOS TVs.
+Minimal monochrome icons for the [Hearth](https://github.com/rudra-avatar/Hearth) launcher on rooted LG webOS TVs.
 
-## Contents
+`icons/` contains 160x160 white-on-transparent PNGs for monochrome tile styles. The original exported icons are kept in `icons-original/`.
 
-- `manifest.json` — Hearth theme manifest (`Minimal Mono`)
-- `icons/` — 28 minimal white-on-transparent `160×160` PNG icons designed for monochrome styling
-- `icons-original/` — Backup of the original exported webOS app icons
-- `wallpaper/` — Theme wallpaper
-- `saver/` — Screen saver video
+## Package
 
-## Packaging
-
-Hearth requires `manifest.json` at the root of the zip and rejects unsupported files like `.DS_Store`:
-
-```bash
+```sh
 zip -r minimal-mono.zip manifest.json icons wallpaper saver -x "*.DS_Store"
 ```
 
-## Installing
+## Install
 
-1. Copy `minimal-mono.zip` to `/media/developer/themes/` on your rooted TV:
-   ```bash
-   scp minimal-mono.zip root@<TV-IP>:/media/developer/themes/
-   ```
-2. On the TV, open **Hearth → Settings → Look → Theme → Current theme**, press **OK**, and select **Minimal Mono**.
+Copy the zip to the TV:
+
+```sh
+scp minimal-mono.zip root@<tv-ip>:/media/developer/themes/
+```
+
+Then in Hearth, open Settings > Look > Theme > Current theme and select `Minimal Mono`.
